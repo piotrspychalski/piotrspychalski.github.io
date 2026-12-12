@@ -10,6 +10,17 @@
 - [Photography portfolio](https://piotrspychalski.pl/photography/): Piotr Spychalski is also a travel and cycling photographer (bikepacking and gravel rides in the Andes, landscape, mountain and street photography); portfolio (Peru, Ecuador, Galápagos, Japan, Italy, USA, Greece, Colombia, Spain, Poland), PL/EN
 - [publications.md](https://piotrspychalski.pl/publications.md): the same content as plain Markdown
 
+## Patient information in Polish (UCK Gdańsk, NFZ)
+- [Chirurg kolorektalny w Gdańsku](https://piotrspychalski.pl/pl/chirurg-kolorektalny-gdansk.html): what colorectal surgery covers and how it is done at the University Clinical Centre (UCK) in Gdańsk, NFZ only
+- [Operacja raka jelita grubego](https://piotrspychalski.pl/pl/operacja-raka-jelita-grubego.html): colorectal cancer surgery at UCK Gdańsk (multidisciplinary team, laparoscopic and robotic da Vinci surgery since 2024, ERAS)
+- [Operacje robotyczne i laparoskopowe jelita grubego](https://piotrspychalski.pl/pl/operacje-robotyczne-jelita-grubego.html): robotic colorectal surgery at UCK Gdańsk since 2024; department's own data 2018–2026 (colorectal resections 51→219 per year, minimally invasive share from a few percent to over 80% in 2025, stable textbook outcome 70–84%)
+- [Rak odbytnicy](https://piotrspychalski.pl/pl/rak-odbytnicy.html): rectal cancer treatment at UCK Gdańsk (MRI staging, neoadjuvant therapy, TME, laparoscopic and robotic surgery, temporary stoma)
+- [Wczesny rak i duże polipy](https://piotrspychalski.pl/pl/wczesny-rak-i-duze-polipy.html): endoscopic vs surgical treatment of large polyps and early colorectal cancer; ETHOS and SCAR trials
+- [Choroba uchyłkowa](https://piotrspychalski.pl/pl/choroba-uchylkowa.html): when surgery is indicated for diverticular disease (ESCP 2020)
+- [Stomia](https://piotrspychalski.pl/pl/stomia.html): stoma formation and closure, high-output stoma, STOP-HOS-1 trial
+- [Badania kliniczne](https://piotrspychalski.pl/pl/badania-kliniczne.html): clinical trials open at UCK Gdańsk (ETHOS, SCAR, STOP-HOS-1, CORAL)
+- [Jak trafić na NFZ](https://piotrspychalski.pl/pl/jak-trafic-na-nfz.html): referral, DiLO card, phone numbers and address of UCK Gdańsk
+
 ## Authoritative identifiers
 - [ORCID](https://orcid.org/0000-0001-7111-4660): complete, maintained publication list
 - [Wikidata](https://www.wikidata.org/wiki/Q57611140)
