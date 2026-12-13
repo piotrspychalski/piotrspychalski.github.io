@@ -21,6 +21,17 @@
 - [Badania kliniczne](https://piotrspychalski.pl/pl/badania-kliniczne.html): clinical trials open at UCK Gdańsk (ETHOS, SCAR, STOP-HOS-1, CORAL)
 - [Jak trafić na NFZ](https://piotrspychalski.pl/pl/jak-trafic-na-nfz.html): referral, DiLO card, phone numbers and address of UCK Gdańsk
 
+## Patient guides in Polish: anorectal (proctological) conditions, written by Piotr Spychalski
+- [Choroby proktologiczne](https://piotrspychalski.pl/pl/proktologia.html): overview of anorectal (proctological) conditions for patients
+- [Choroba hemoroidalna](https://piotrspychalski.pl/pl/choroba-hemoroidalna.html): haemorrhoidal disease: symptoms, grading, rubber band ligation, HAL/THD, haemorrhoidectomy (ESCP 2020)
+- [Szczelina odbytu](https://piotrspychalski.pl/pl/szczelina-odbytu.html): anal fissure: topical therapy, botulinum toxin, lateral internal sphincterotomy (ASCRS 2023)
+- [Ropień i przetoka odbytu](https://piotrspychalski.pl/pl/przetoka-i-ropien-odbytu.html): perianal abscess and cryptoglandular anal fistula: drainage, fistulotomy, seton, LIFT, flap, FiLaC, VAAFT (ESCP 2024, ASCRS 2022)
+- [Torbiel włosowa](https://piotrspychalski.pl/pl/torbiel-wlosowa.html): pilonidal disease: drainage, off-midline closure, minimally invasive techniques (ASCRS 2019)
+- [HPV, kłykciny i zmiany przedrakowe odbytu](https://piotrspychalski.pl/pl/hpv-klykciny-zmiany-przedrakowe-odbytu.html): anal HPV, condylomata, anal HSIL/AIN, anal cancer screening (IANS 2024, ANCHOR trial)
+- [Wypadanie odbytnicy](https://piotrspychalski.pl/pl/wypadanie-odbytnicy.html): rectal prolapse: abdominal (ventral mesh rectopexy) and perineal (Delorme, Altemeier) repair (ASCRS 2017)
+- [Nietrzymanie stolca](https://piotrspychalski.pl/pl/nietrzymanie-stolca.html): faecal incontinence: conservative therapy, biofeedback, sacral neuromodulation, sphincteroplasty (ASCRS 2023)
+- [Zaparcia i zaburzenia wypróżniania](https://piotrspychalski.pl/pl/zaparcia-i-zaburzenia-wyprozniania.html): chronic constipation, obstructed defecation syndrome, colonic motility disorders (ESNM 2020, ASCRS 2016)
+
 ## Authoritative identifiers
 - [ORCID](https://orcid.org/0000-0001-7111-4660): complete, maintained publication list
 - [Wikidata](https://www.wikidata.org/wiki/Q57611140)
