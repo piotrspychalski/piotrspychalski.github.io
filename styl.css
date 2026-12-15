@@ -35,10 +35,13 @@ figure { margin:20px 0; } figure img { display:block; width:100%; height:auto; b
 
 /* Strona główna (PL i EN): zdjęcie z opisem, niżej sekcje z tytułem po lewej */
 .dom { max-width:1040px; }
-.wstep { display:grid; grid-template-columns:220px minmax(0,1fr); gap:36px; align-items:start; padding-bottom:36px; }
+.wstep { display:grid; grid-template-columns:220px minmax(0,1fr); gap:36px; align-items:center; padding-bottom:36px; }
 .wstep img { display:block; width:220px; height:220px; object-fit:cover; border:1px solid var(--hair); } .wstep p:last-child { margin-bottom:0; }
 .blok { display:grid; grid-template-columns:220px minmax(0,1fr); gap:36px; padding:28px 0 16px; border-top:1px solid var(--hair); }
 .blok h2 { margin:0; font-size:18px; } .blok li:first-child, .blok h3:first-child { margin-top:0; }
+.pobierz { margin:14px 0 12px; max-width:220px; } .pobierz strong { display:block; color:var(--ink-2); margin-bottom:2px; }
+.pobierz a { display:flex; justify-content:space-between; gap:10px; padding:6px 0; border-bottom:1px solid var(--hair); font-weight:600; text-decoration:none; }
+.pobierz span { font-weight:400; color:var(--muted); white-space:nowrap; } .pobierz small { display:block; margin-top:10px; font-size:13px; line-height:1.5; }
 
 /* Menu w jednym rzędzie ze wspólnym paskiem (pasek.js) */
 #hoebm-pasek .top nav { margin-left:auto; flex-wrap:nowrap; gap:0 18px; white-space:nowrap; }
