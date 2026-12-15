@@ -37,6 +37,10 @@ figure { margin:20px 0; } figure img { display:block; width:100%; height:auto; b
 .blok { display:grid; grid-template-columns:220px minmax(0,1fr); gap:36px; padding:28px 0 16px; border-top:1px solid var(--hair); }
 .blok h2 { margin:0; font-size:18px; } .blok li:first-child { margin-top:0; }
 
+/* Menu w jednym rzędzie ze wspólnym paskiem (pasek.js) */
+#hoebm-pasek .top nav { margin-left:auto; flex-wrap:nowrap; gap:0 18px; white-space:nowrap; }
+@media (max-width:980px) { #hoebm-pasek .top nav { gap:0 10px; } #hoebm-pasek .top nav a { font-size:12.5px; } }
+
 footer { max-width:1040px; margin:32px auto 0; padding:18px 22px 44px; border-top:1px solid var(--hair); font-size:13.5px; color:var(--muted); }
 footer a { color:var(--muted); } footer ul { list-style:none; padding:0; margin:6px 0 12px; columns:3; } footer li { margin:3px 0; }
 
