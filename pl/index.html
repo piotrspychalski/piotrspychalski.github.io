@@ -54,26 +54,28 @@
   ]
 }
 </script>
-<style>
-  :root { --bg:#ffffff; --fg:#1d1d1f; --muted:#5f6368; --link:#1a56b0; --rule:#e3e3e3; --box:#f5f7fa; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#121212; --fg:#e8e8e8; --muted:#a0a0a0; --link:#8ab4f8; --rule:#2c2c2c; --box:#1c1f24; } }
-  body { background:var(--bg); color:var(--fg); font:17px/1.6 Georgia, "Times New Roman", serif; max-width:760px; margin:0 auto; padding:32px 16px 64px; }
-  h1 { font-size:1.7rem; margin:0 0 4px; } h2 { font-size:1.2rem; margin:32px 0 8px; border-bottom:1px solid var(--rule); padding-bottom:4px; }
-  p.sub { color:var(--muted); margin:0 0 16px; } a { color:var(--link); } ul, ol { padding-left:22px; } li { margin:6px 0; }
-  .box { background:var(--box); border-radius:8px; padding:12px 16px; } .small { color:var(--muted); font-size:.9rem; }
-  .ids a { margin-right:12px; white-space:nowrap; }
-  footer { margin-top:40px; border-top:1px solid var(--rule); padding-top:12px; font-size:.85rem; color:var(--muted); }
-  footer a { color:var(--muted); } footer ul { list-style:none; padding:0; margin:6px 0 0; columns:2; } footer li { margin:2px 0; }
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@700;800&display=swap">
+<link rel="stylesheet" href="/styl.css">
 </head>
 <body>
-<main>
+<script src="https://houseofebm.com/pasek.js" data-strona="autor"></script>
+<header class="top"><a class="marka" href="/pl/">dr n. med. Piotr Spychalski</a><nav aria-label="Menu strony"><a href="/pl/#leczenie">Leczenie</a><a href="/pl/#badania">Badania kliniczne</a><a href="/pl/publikacje/">Publikacje</a><a href="/pl/#granty">Doradztwo grantowe</a><a href="/pl/media/">Dla mediów</a></nav></header>
+<main class="dom">
+<div class="wstep">
+<img src="/media/piotr-spychalski-headshot-800.jpg" width="800" height="800" alt="dr n. med. Piotr Spychalski w fartuchu lekarskim, Uniwersyteckie Centrum Kliniczne w Gdańsku">
+<div>
 <h1>dr n. med. Piotr Spychalski</h1>
-<p class="sub">Specjalista chirurgii ogólnej · oddział chirurgii kolorektalnej, Uniwersyteckie Centrum Kliniczne w Gdańsku · <a href="/pl/publikacje/">Publikacje</a> · <a href="/photography/">Fotografia</a> · <a href="/surgitome/">SURGITOME</a> · <a href="https://houseofebm.com/">House of EBM</a> · <a href="https://houseofebm.com/sports-academy/">HoEBM Academy</a> · <a href="#granty">Doradztwo grantowe</a> · <a href="/pl/media/">Dla mediów</a> · <a href="/?lang=en" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a></p>
+<p class="sub">Specjalista chirurgii ogólnej · oddział chirurgii kolorektalnej, Uniwersyteckie Centrum Kliniczne w Gdańsku</p>
 
 <p>Pracuję w Klinice Chirurgii Onkologicznej, Transplantacyjnej i Ogólnej Uniwersyteckiego Centrum Klinicznego (UCK) w Gdańsku, w zespole chirurgii kolorektalnej. Jestem adiunktem Gdańskiego Uniwersytetu Medycznego i koordynatorem naukowym Laboratorium Badań w Medycynie Narządowej GUMed. W latach 2020 do 2024 byłem rezydentem koordynującym, a w latach 2022 do 2024 pełnomocnikiem Kierownika Kliniki ds. zarządzania zmianą i rozwoju; jestem autorem procedury pracy zespołu wielodyscyplinarnego w Centrum Leczenia Raka Jelita Grubego UCK. Założyłem <a href="https://houseofebm.com">House of EBM</a>. Prowadzę badania kliniczne dotyczące leczenia raka jelita grubego.</p>
+</div>
+</div>
 
+<section class="blok" id="leczenie">
 <h2>Zakres leczenia</h2>
+<div>
 <ul>
   <li><strong><a href="/pl/operacja-raka-jelita-grubego.html">Rak jelita grubego</a> (okrężnicy i <a href="/pl/rak-odbytnicy.html">odbytnicy</a>):</strong> kwalifikacja i leczenie operacyjne w Centrum Leczenia Raka Jelita Grubego UCK.</li>
   <li><strong><a href="/pl/operacje-robotyczne-jelita-grubego.html">Chirurgia robotyczna i laparoskopowa jelita grubego</a>:</strong> operacje z użyciem systemu da Vinci (w UCK od 2024 roku) oraz techniką laparoskopową.</li>
@@ -82,8 +84,12 @@
   <li><strong><a href="/pl/stomia.html">Stomia</a>:</strong> wyłonienie stomii, odtworzenie ciągłości przewodu pokarmowego, leczenie powikłań, w tym stomii wysoko wydzielającej.</li>
   <li><strong><a href="/pl/proktologia.html">Choroby proktologiczne</a>:</strong> m.in. choroba hemoroidalna.</li>
 </ul>
+</div>
+</section>
 
+<section class="blok">
 <h2>Konsultacje i rejestracja</h2>
+<div>
 <div class="box">
 <p>Przyjmuję wyłącznie w ramach NFZ w Uniwersyteckim Centrum Klinicznym w Gdańsku. Nie prowadzę praktyki prywatnej. Leczymy pacjentów z Gdańska, Gdyni, Sopotu, całego województwa pomorskiego i spoza niego (<a href="/pl/jak-trafic-na-nfz.html">jak trafić na leczenie</a>).</p>
 <ol>
@@ -94,8 +100,12 @@
 </ol>
 <p class="small">Szczegóły o Centrum Leczenia Raka Jelita Grubego: <a href="https://uck.pl/jednostki-szpitala/centra/centrum-leczenia.html">uck.pl</a>. Opinie pacjentów: <a href="https://www.znanylekarz.pl/profil/piotr-spychalski">ZnanyLekarz</a>.</p>
 </div>
+</div>
+</section>
 
+<section class="blok" id="badania">
 <h2>Badania kliniczne z udziałem pacjentów</h2>
+<div>
 <p>Udział w badaniu jest dobrowolny. O kwalifikacji decyduje zespół badawczy po ocenie lekarskiej. Badania prowadzone obecnie w UCK w Gdańsku (<a href="/pl/badania-kliniczne.html">więcej o badaniach</a>):</p>
 <ul>
   <li><strong>ETHOS:</strong> wczesny rak okrężnicy; porównanie endoskopowego wycięcia pełnej grubości ściany jelita z operacją. Współkierownik badania; kierownik ośrodka w Gdańskim Uniwersytecie Medycznym. <a href="https://clinicaltrials.gov/study/NCT06940947">NCT06940947</a></li>
@@ -104,8 +114,12 @@
 </ul>
 <p class="small">Rekrutacja zakończona: PRISTINE, porównanie profilaktycznej podciśnieniowej terapii rany z pierwotnym zamknięciem rany po laparotomii w trybie pilnym z powodu zapalenia otrzewnej (kierownik badania; trwa analiza wyników; <a href="https://clinicaltrials.gov/study/NCT05684198">NCT05684198</a>).<br>
 W toku: badanie CORAL porównujące operacje robotyczne i laparoskopowe okrężnicy (kierownik badania; finansowanie Agencji Badań Medycznych, lata 2026 do 2031).</p>
+</div>
+</section>
 
+<section class="blok">
 <h2>Działalność naukowa</h2>
+<div>
 <ul>
   <li><strong>Badania przesiewowe raka jelita grubego i jakość kolonoskopii:</strong> współautor randomizowanego badania NordICC oraz analiz z Programu Badań Przesiewowych Raka Jelita Grubego (wskaźnik wykrywalności gruczolaków, masa ciała a ryzyko raka jelita grubego, bezpieczeństwo badań przesiewowych).</li>
   <li><strong>Leczenie wczesnego raka jelita grubego z zachowaniem narządu:</strong> kierownik projektu w Gdańskim Uniwersytecie Medycznym, współwnioskodawca i główny współautor wniosku projektu Horyzont Europa ECOPOP (grant 101156165, koordynator: Uniwersytet w Oslo, 16 partnerów), w ramach którego prowadzone są trzy badania z randomizacją: ETHOS (<a href="https://clinicaltrials.gov/study/NCT06940947">NCT06940947</a>), SCAR (<a href="https://clinicaltrials.gov/study/NCT06057350">NCT06057350</a>) i T-REX (<a href="https://clinicaltrials.gov/study/NCT07669298">NCT07669298</a>); współkierownik badania ETHOS.</li>
@@ -114,8 +128,12 @@ W toku: badanie CORAL porównujące operacje robotyczne i laparoskopowe okrężn
   <li><strong>Badania komercyjne:</strong> WoundWatch (WW001; sponsor CutoSense Oy), kierownik ośrodka w Gdańsku, badanie zakończone i opublikowane (<a href="https://clinicaltrials.gov/study/NCT05805137">NCT05805137</a>); 09 AP ONCON (sponsor AronPharma), główny badacz, badanie zakończone i opublikowane (<a href="https://clinicaltrials.gov/study/NCT06017661">NCT06017661</a>).</li>
   <li><strong>Inne projekty finansowane:</strong> skuteczność protonoterapii w raku wątrobowokomórkowym (Aarhus University Research Foundation; kierownik); matryca czujników bioimpedancji do monitorowania ran trudno gojących się (grant badawczy European Wound Management Association; współkierownik); białka homeostazy hormonów tarczycy w komórkach raka jelita grubego (Narodowe Centrum Nauki, MINIATURA 3; wnioskodawca); AdMedVoice (Narodowe Centrum Badań i Rozwoju, INFOSTRATEG IV; wykonawca); dwa projekty w programie ministerialnym „Studenckie koła naukowe tworzą innowacje”: SUREgery, narzędzie uczenia maszynowego do szacowania czasu operacji, oraz polimorfizmy pojedynczego nukleotydu jako biomarkery odpowiedzi na leczenie neoadiuwantowe raka odbytnicy (kierownik).</li>
 </ul>
+</div>
+</section>
 
+<section class="blok">
 <h2>Wybrane publikacje</h2>
+<div>
 <ul lang="en">
   <li>Kaminski MF, Kalager M, Løberg M, …, Spychalski P, …, Bretthauer M. Long-term effects of colonoscopy screening on colorectal cancer incidence and mortality: a multicountry, population-based randomised controlled trial. <em>Lancet</em>. 2026;407:1787-1795. <a href="https://doi.org/10.1016/S0140-6736(26)00508-8">doi:10.1016/S0140-6736(26)00508-8</a></li>
   <li>Pilonis ND, Spychalski P, Kalager M, et al. Adenoma detection rates by physicians and subsequent colorectal cancer risk. <em>JAMA</em>. 2025;333:400-407. <a href="https://doi.org/10.1001/jama.2024.22975">doi:10.1001/jama.2024.22975</a></li>
@@ -132,8 +150,12 @@ W toku: badanie CORAL porównujące operacje robotyczne i laparoskopowe okrężn
 </ul>
 <p class="small">PubMed: 53 artykuły (13 jako pierwszy autor, w tym 3 jako współpierwszy; 3 jako ostatni autor). Scopus: 659 cytowań, indeks Hirscha 15. Sumaryczny impact factor 558,8, punktacja MNiSW 6170. Stan na 19 listopada 2026 (analiza bibliometryczna Biblioteki Głównej GUMed).</p>
 <p>Wszystkie publikacje z opisami w przystępnym języku: <a href="/pl/publikacje/">Publikacje: streszczenia</a> (<a href="/publications/" hreflang="en" lang="en" onclick="try{localStorage.setItem('lang','en')}catch(e){}">English</a>). Pełna lista: <a href="https://orcid.org/0000-0001-7111-4660">ORCID</a>.</p>
+</div>
+</section>
 
+<section class="blok">
 <h2>Wykształcenie i kwalifikacje</h2>
+<div>
 <ul>
   <li>Specjalista chirurgii ogólnej (2024); dyplom lekarza (2017) i stopień doktora nauk medycznych (2021), Gdański Uniwersytet Medyczny; rozprawa o epidemiologii i diagnostyce raka jelita grubego i jego zmian przedrakowych w Programie Badań Przesiewowych Raka Jelita Grubego, wyróżniona.</li>
   <li>Studia podyplomowe z koloproktologii praktycznej (Uniwersytet Jagielloński).</li>
@@ -143,8 +165,12 @@ W toku: badanie CORAL porównujące operacje robotyczne i laparoskopowe okrężn
   <li>Staże naukowe i kliniczne: Clinical Effectiveness Research Group, Uniwersytet w Oslo; Danish Centre for Particle Therapy, Uniwersytet w Aarhus; Oddział Chirurgii Przewodu Pokarmowego, Europejski Instytut Onkologii w Mediolanie. Profesor wizytujący, Uniwersytet Mediolański (2023).</li>
   <li>Członek European Society of Coloproctology (ESCP) i Towarzystwa Chirurgów Polskich (TChP).</li>
 </ul>
+</div>
+</section>
 
+<section class="blok">
 <h2>Nagrody i granty</h2>
+<div>
 <ul>
   <li>Grant ESOR na Multidisciplinary Visiting Fellowship (Amsterdam i Maastricht).</li>
   <li>Grant wyjazdowy w programie Inicjatywa Doskonałości: Uczelnia Badawcza, Gdański Uniwersytet Medyczny (pobyt badawczy na Uniwersytecie w Oslo).</li>
@@ -155,8 +181,12 @@ W toku: badanie CORAL porównujące operacje robotyczne i laparoskopowe okrężn
   <li>Grant ESMO Translational Research Unit Fellowship (Wiedeń); grant Uniwersytetu w Aarhus na staż naukowy; grant wyjazdowy UEG (kurs Evidence-Based Medicine, Wiedeń); grant wyjazdowy ESO-ESMO-RCE (Mediolan).</li>
   <li>Stypendium projakościowe Gdańskiego Uniwersytetu Medycznego (dwukrotnie).</li>
 </ul>
+</div>
+</section>
 
+<section class="blok">
 <h2>Kursy</h2>
+<div>
 <ul>
   <li>ESCP Pre-Conference Course: Anal Fistula, całodniowy kurs praktyczny, oraz 21. Konferencja Naukowa ESCP, Praga (2026).</li>
   <li>Scientific Writing in Medicine, Szpital Uniwersytecki w Oslo.</li>
@@ -166,8 +196,12 @@ W toku: badanie CORAL porównujące operacje robotyczne i laparoskopowe okrężn
   <li>Medical Innovation Day, Aarhus.</li>
   <li>Certified Professional Product Manager, Product Academy.</li>
 </ul>
+</div>
+</section>
 
+<section class="blok">
 <h2>Wykłady, konferencje i recenzje</h2>
+<div>
 <ul>
   <li>Warsaw Live Endoscopy, Narodowy Instytut Onkologii, Warszawa: członek Komitetu Programowego i współorganizator (2025, 2026); wykład „Endoskopia w zmienionej anatomii pooperacyjnej” i współprowadzenie sesji (2026); sympozjum wideo o endoskopowym leczeniu przetok przewodu pokarmowego (2025).</li>
   <li>ACE2-EU Grants Academy, Gdański Uniwersytet Medyczny (2026): wykład otwierający o przygotowaniu wniosku Horyzont Europa ECOPOP.</li>
@@ -180,8 +214,12 @@ W toku: badanie CORAL porównujące operacje robotyczne i laparoskopowe okrężn
   <li>Cykl szkoleń z opieki nad stomią, Coloplast: wykładowca. Warsztaty i kursy z medycyny opartej na dowodach dla studentów.</li>
   <li>Recenzent czasopism: Journal of Voice, Biology of Sex Differences, OncoTargets and Therapy, European Journal of Translational and Clinical Medicine; recenzent streszczeń, International Student Scientific Conference, Gdańsk (2026).</li>
 </ul>
+</div>
+</section>
 
-<h2 id="granty">House of EBM: doradztwo naukowe i pozyskiwanie grantów</h2>
+<section class="blok" id="granty">
+<h2>House of EBM: doradztwo naukowe i pozyskiwanie grantów</h2>
+<div>
 <p>W <a href="https://houseofebm.com/">House of EBM</a>, które założyłem w 2020 roku, prowadzę kursy on-line z medycyny opartej na faktach i metodologii badań oraz doradzam zespołom badawczym w planowaniu badań, statystyce i przygotowaniu publikacji.</p>
 <p><strong>Doradztwo w pozyskiwaniu grantów i składaniu wniosków do programu Horizon Europe (Horyzont Europa) i do Agencji Badań Medycznych (ABM)</strong> w naukach medycznych i naukach o zdrowiu: wybór konkursu, budowa konsorcjum i pakietów prac, pisanie i redakcja wniosku (Horizon Europe: część B, czyli Excellence, Impact, Implementation; ABM: uzasadnienie, protokół badania, wielkość próby, harmonogram, budżet), recenzja próbna przed terminem, złożenie wniosku w Funding &amp; Tenders Portal lub w systemie ABM oraz ponowna aplikacja po odrzuceniu.</p>
 <ul>
@@ -189,13 +227,21 @@ W toku: badanie CORAL porównujące operacje robotyczne i laparoskopowe okrężn
   <li><strong>Agencja Badań Medycznych:</strong> kierownik badania CORAL (ABM/2025/2; 12,0 mln zł; pierwsze miejsce na liście rankingowej konkursu).</li>
 </ul>
 <p>Kontakt: <a href="mailto:info@houseofebm.com">info@houseofebm.com</a> · <a href="https://houseofebm.com/#granty">houseofebm.com/#granty</a></p>
+</div>
+</section>
 
+<section class="blok">
 <h2>Dydaktyka</h2>
+<div>
 <p><a href="https://piotrspychalski.pl/surgitome/">SURGITOME</a>: interaktywny trójwymiarowy model anatomii przewodu pokarmowego po operacjach, przeznaczony dla studentów i lekarzy.</p>
-<p><a href="https://houseofebm.com/sports-academy/">HoEBM Academy</a>: interaktywne ryciny schematyczne z fizjologii sportów wytrzymałościowych, w których każda liczba ma podane źródło (House of EBM). <a href="https://github.com/piotrspychalski/sports-academy">Kod źródłowy</a>.</p>
+<p><a href="https://houseofebm.com/sports-academy/">House of EBM Sports Academy</a>: interaktywne ryciny schematyczne z fizjologii sportów wytrzymałościowych, w których każda liczba ma podane źródło (House of EBM). <a href="https://github.com/piotrspychalski/sports-academy">Kod źródłowy</a>.</p>
 <p>Opiekun Studenckiego Koła Naukowego Chirurgii Ogólnej GUMed (2018 do 2022); doradca Studenckiego Towarzystwa Naukowego GUMed; tutor w I edycji Szkoły Młodych Naukowców STN GUMed (2026); promotor pomocniczy dwóch rozpraw doktorskich (lek. Magdalena Antoszewska; dr n. med. Jan Stefaniak). Autor programu i współprowadzący kursów symulacyjnych z laparoskopii kolorektalnej i zespoleń jelitowych (Centrum Symulacji GUMed); organizator kursów z medycyny opartej na dowodach; współinicjator reformy przedmiotu „Chirurgia”. Członek Komitetu Programowego konferencji Warsaw Live Endoscopy (2025, 2026).</p>
+</div>
+</section>
 
+<section class="blok">
 <h2>Profile</h2>
+<div>
 <p class="ids">
   <a href="https://orcid.org/0000-0001-7111-4660">ORCID</a>
   <a href="https://scholar.google.com/citations?user=gsedoL4AAAAJ">Google Scholar</a>
@@ -207,6 +253,8 @@ W toku: badanie CORAL porównujące operacje robotyczne i laparoskopowe okrężn
 </p>
 
 <p class="small">Strona ma charakter informacyjny i nie zastępuje konsultacji lekarskiej.</p>
+</div>
+</section>
 </main>
 <footer>
   <strong>Dla pacjentów</strong>
