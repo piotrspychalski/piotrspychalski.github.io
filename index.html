@@ -11,7 +11,7 @@
   var langs = navigator.languages || [navigator.language || ''];
   var pl = false;
   for (var i = 0; i < langs.length; i++) if (/^pl/i.test(langs[i])) pl = true;
-  if (saved === 'pl' || (!saved && pl)) location.replace('/pl/');
+  if (saved === 'pl' || (!saved && pl)) location.replace('/pl/' + ({ '#practice': '#leczenie', '#publications': '#publikacje', '#grants': '#granty', '#media': '#media' }[location.hash] || ''));
 })();
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -97,7 +97,7 @@
 </head>
 <body>
 <script src="https://houseofebm.com/pasek.js" data-strona="autor" data-naglowek="header.top" data-logo=".marka" data-telefon="menu"></script>
-<header class="top"><a class="marka" href="/">Piotr Spychalski, MD, PhD</a><nav aria-label="Menu"><a href="/#practice">Clinical practice</a><a href="/publications/">Publications</a><a href="/#grants">Grant consultancy</a><a href="/media/">Media</a><a href="/pl/" hreflang="pl">For patients (PL)</a></nav></header>
+<header class="top"><a class="marka" href="/">Piotr Spychalski, MD, PhD</a><nav aria-label="Menu"><a href="/#practice">Clinical practice</a><a href="/#publications">Publications</a><a href="/#grants">Grant consultancy</a><a href="/#media">Media</a></nav></header>
 <main class="dom">
 <div class="wstep">
 <img src="/media/piotr-spychalski-headshot-800.jpg" width="800" height="800" alt="Piotr Spychalski, MD, PhD, in a white coat at the University Clinical Centre in Gdańsk">
@@ -122,6 +122,7 @@
   <li><strong>Stoma surgery:</strong> stoma formation, restoration of bowel continuity and management of complications, including high-output stoma.</li>
   <li><strong>Proctology:</strong> including haemorrhoidal disease.</li>
 </ul>
+<p>Information for patients is in Polish: <a href="/pl/" hreflang="pl" onclick="try{localStorage.setItem('lang','pl')}catch(e){}">informacje dla pacjentów</a>.</p>
 </div>
 </section>
 
@@ -153,7 +154,7 @@ Ongoing: CORAL, comparing robotic and laparoscopic colon resection (Principal In
 </div>
 </section>
 
-<section class="blok">
+<section class="blok" id="publications">
 <h2>Selected publications</h2>
 <div>
 <ul>
@@ -171,7 +172,7 @@ Ongoing: CORAL, comparing robotic and laparoscopic colon resection (Principal In
   <li>Spychalski P, Błażyńska-Spychalska A, Kobiela J. Estimating case fatality rates of COVID-19. <em>Lancet Infect Dis</em>. 2020;20:774-775. <a href="https://doi.org/10.1016/S1473-3099(20)30246-2">doi:10.1016/S1473-3099(20)30246-2</a></li>
 </ul>
 <p class="small">PubMed: 53 articles (13 as first author, including 3 as co-first author; 3 as last author). Scopus: 659 citations, h-index 15. Total impact factor 558.8; Polish Ministry (MNiSW) points 6,170. As of 19 November 2026 (Medical University of Gdańsk Main Library bibliometric analysis).</p>
-<p>All publications with plain-language summaries: <a href="/publications/">Publications</a> (<a href="/pl/publikacje/" hreflang="pl" lang="pl" onclick="try{localStorage.setItem('lang','pl')}catch(e){}">po polsku</a>). Master list: <a href="https://orcid.org/0000-0001-7111-4660">ORCID</a>.</p>
+<p><a href="/publications/">All 64 publications with plain-language summaries</a> (<a href="/pl/publikacje/" hreflang="pl" lang="pl" onclick="try{localStorage.setItem('lang','pl')}catch(e){}">po polsku</a>). Master list: <a href="https://orcid.org/0000-0001-7111-4660">ORCID</a>.</p>
 </div>
 </section>
 
@@ -261,6 +262,19 @@ Ongoing: CORAL, comparing robotic and laparoscopic colon resection (Principal In
 </div>
 </section>
 
+<section class="blok" id="media">
+<h2>Media</h2>
+<div>
+<h3>Short bio</h3>
+<p>Piotr Spychalski, MD, PhD, is a colorectal surgeon at the University Clinical Centre in Gdańsk and Assistant Professor at the Medical University of Gdańsk, Poland. His research covers colorectal cancer screening and colonoscopy quality, organ-preserving treatment of early colorectal cancer and randomised trials in colorectal surgery. He is Principal Investigator of CORAL, a multicentre trial comparing robotic and laparoscopic colon resection, and leads the Gdańsk site of the Horizon Europe project ECOPOP.</p>
+<h3>Headshot</h3>
+<p class="dl">Download: <a href="/media/piotr-spychalski-headshot.jpg" download>high resolution (JPG, 2000 × 2000 px, 0.3 MB)</a> <a href="/media/piotr-spychalski-headshot-800.jpg" download>web (JPG, 800 × 800 px)</a></p>
+<p class="small">Free to use in articles, programmes and conference materials about Piotr Spychalski. Please do not crop the face or alter the image.</p>
+<h3>Contact</h3>
+<p><a href="mailto:piotr.spychalski@gumed.edu.pl">piotr.spychalski@gumed.edu.pl</a></p>
+</div>
+</section>
+
 <section class="blok">
 <h2>Profiles</h2>
 <div>
@@ -275,6 +289,7 @@ Ongoing: CORAL, comparing robotic and laparoscopic colon resection (Principal In
 </div>
 </section>
 </main>
+<script src="/menu.js"></script>
 <script data-goatcounter="https://piotrspychalski.goatcounter.com/count"
         async src="https://gc.zgo.at/count.js"></script>
 </body>
