@@ -9,7 +9,7 @@
     // Koniec strony: krótka sekcja z końca może nie dojechać do góry okna, więc decyduje kliknięty link
     var cel = location.hash && document.getElementById(location.hash.slice(1));
     if (cel && innerHeight + scrollY >= document.documentElement.scrollHeight - 2 && cel.getBoundingClientRect().top >= 0) tu = cel;
-    linki.forEach(function (a) { if (tu && tu.id && a.hash === '#' + tu.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    linki.forEach(function (a) { if (tu && a.hash === '#' + (tu.getAttribute('data-menu') || tu.id)) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
   }
   function zaplanuj() { if (!czeka) { czeka = true; requestAnimationFrame(odswiez); } }
   ['scroll', 'resize', 'hashchange', 'load'].forEach(function (z) { addEventListener(z, zaplanuj, { passive: true }); });
