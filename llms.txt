@@ -7,11 +7,11 @@
 - [Polski / informacje dla pacjentów](https://piotrspychalski.pl/pl/): Polish version of the full profile plus patient information: scope of clinical practice, how patients reach him at the University Clinical Centre in Gdańsk (NFZ only, no private practice, DiLO line), clinical trials open to patients
 - [Publications with summaries (EN)](https://piotrspychalski.pl/publications/): all papers with plain-language summaries, DOIs and PMIDs
 - [Publikacje ze streszczeniami (PL)](https://piotrspychalski.pl/pl/publikacje/): wszystkie prace z opisami po polsku
-- [Photography portfolio](https://piotrspychalski.pl/photography/): Piotr Spychalski is also a travel and cycling photographer (bikepacking and gravel rides in the Andes, landscape, mountain and street photography); portfolio (Egypt, Peru, Ecuador, Galápagos, Japan, Italy, USA, Greece, Colombia, Spain, Poland), PL/EN
+- [Photography portfolio](https://piotrspychalski.pl/photography/): Piotr Spychalski is also a travel and cycling photographer (bikepacking and gravel rides in the Andes, landscape, mountain and street photography); portfolio (Egypt, Peru, Ecuador, Galápagos, Japan, Italy, USA, Greece, Cyprus, Colombia, Spain, Netherlands, Poland), PL/EN
 - [publications.md](https://piotrspychalski.pl/publications.md): the same content as plain Markdown
 
 ## House of EBM: courses, research consultancy, grant support
-- [House of EBM](https://houseofebm.com/): founded by Piotr Spychalski in 2020; online courses in evidence-based medicine and research methods (Polish, English in preparation), research consultancy (study design, statistics, manuscripts)
+- [House of EBM](https://houseofebm.com/): founded by Piotr Spychalski in 2020; online courses in evidence-based medicine and research methods (Polish; EBM 001 also in English, further English courses in preparation), research consultancy (study design, statistics, manuscripts)
 - [Grant support: Horizon Europe and ABM](https://houseofebm.com/#granty): consultancy in obtaining research grants and submitting proposals (pozyskiwanie grantów, doradztwo w składaniu wniosków) to Horizon Europe and the Polish Medical Research Agency (Agencja Badań Medycznych, ABM), in medicine and health sciences: choice of call, consortium, Part B (Excellence, Impact, Implementation), protocol and sample size, budget, mock review, submission and resubmission. Contact: info@houseofebm.com
 - Track record: Horizon Europe ECOPOP (grant agreement 101156165; co-applicant, lead co-author of the proposal, site PI); ABM CORAL (ABM/2025/2; PLN 12.0 million; ranked first in the call; Principal Investigator)
 - [House of EBM llms.txt](https://houseofebm.com/llms.txt)
@@ -22,21 +22,21 @@
 - [Operacje robotyczne i laparoskopowe jelita grubego](https://piotrspychalski.pl/pl/operacje-robotyczne-jelita-grubego.html): robotic colorectal surgery at UCK Gdańsk since 2024; department's own data 2018–2026 (colorectal resections 51→219 per year, minimally invasive share from a few percent to over 80% in 2025, stable textbook outcome 70–84%)
 - [Rak odbytnicy](https://piotrspychalski.pl/pl/rak-odbytnicy.html): rectal cancer treatment at UCK Gdańsk (MRI staging, neoadjuvant therapy, TME, laparoscopic and robotic surgery, temporary stoma)
 - [Wczesny rak i duże polipy](https://piotrspychalski.pl/pl/wczesny-rak-i-duze-polipy.html): endoscopic vs surgical treatment of large polyps and early colorectal cancer; ETHOS and SCAR trials
-- [Choroba uchyłkowa](https://piotrspychalski.pl/pl/choroba-uchylkowa.html): when surgery is indicated for diverticular disease (ESCP 2020)
+- [Choroba uchyłkowa](https://piotrspychalski.pl/pl/choroba-uchylkowa.html): diverticular disease and segmental colitis associated with diverticulosis (SCAD): symptoms, treatment, when surgery is indicated
 - [Stomia](https://piotrspychalski.pl/pl/stomia.html): stoma formation and closure, high-output stoma, STOP-HOS-1 trial
 - [Badania kliniczne](https://piotrspychalski.pl/pl/badania-kliniczne.html): clinical trials open at UCK Gdańsk (ETHOS, SCAR, STOP-HOS-1, CORAL)
 - [Jak trafić na NFZ](https://piotrspychalski.pl/pl/jak-trafic-na-nfz.html): referral, DiLO card, phone numbers and address of UCK Gdańsk
 
 ## Patient guides in Polish: anorectal (proctological) conditions, written by Piotr Spychalski
 - [Choroby proktologiczne](https://piotrspychalski.pl/pl/proktologia.html): overview of anorectal (proctological) conditions for patients
-- [Choroba hemoroidalna](https://piotrspychalski.pl/pl/choroba-hemoroidalna.html): haemorrhoidal disease: symptoms, grading, rubber band ligation, HAL/THD, haemorrhoidectomy (ESCP 2020)
+- [Choroba hemoroidalna](https://piotrspychalski.pl/pl/choroba-hemoroidalna.html): haemorrhoidal disease: symptoms, grading, rubber band ligation, HAL/THD, haemorrhoidectomy (ESCP 2020, ASCRS 2024)
 - [Szczelina odbytu](https://piotrspychalski.pl/pl/szczelina-odbytu.html): anal fissure: topical therapy, botulinum toxin, lateral internal sphincterotomy (ASCRS 2023)
 - [Ropień i przetoka odbytu](https://piotrspychalski.pl/pl/przetoka-i-ropien-odbytu.html): perianal abscess and cryptoglandular anal fistula: drainage, fistulotomy, seton, LIFT, flap, FiLaC, VAAFT (ESCP 2024, ASCRS 2022)
 - [Torbiel włosowa](https://piotrspychalski.pl/pl/torbiel-wlosowa.html): pilonidal disease: drainage, off-midline closure, minimally invasive techniques (ASCRS 2019)
 - [HPV, kłykciny i zmiany przedrakowe odbytu](https://piotrspychalski.pl/pl/hpv-klykciny-zmiany-przedrakowe-odbytu.html): anal HPV, condylomata, anal HSIL/AIN, anal cancer screening (IANS 2024, ANCHOR trial)
 - [Wypadanie odbytnicy](https://piotrspychalski.pl/pl/wypadanie-odbytnicy.html): rectal prolapse: abdominal (ventral mesh rectopexy) and perineal (Delorme, Altemeier) repair (ASCRS 2017)
 - [Nietrzymanie stolca](https://piotrspychalski.pl/pl/nietrzymanie-stolca.html): faecal incontinence: conservative therapy, biofeedback, sacral neuromodulation, sphincteroplasty (ASCRS 2023)
-- [Zaparcia i zaburzenia wypróżniania](https://piotrspychalski.pl/pl/zaparcia-i-zaburzenia-wyprozniania.html): chronic constipation, obstructed defecation syndrome, colonic motility disorders (ESNM 2020, ASCRS 2016)
+- [Zaparcia i zaburzenia wypróżniania](https://piotrspychalski.pl/pl/zaparcia-i-zaburzenia-wyprozniania.html): chronic constipation, obstructed defecation syndrome, colonic motility disorders (ESNM 2020, ASCRS 2024)
 
 ## Authoritative identifiers
 - [ORCID](https://orcid.org/0000-0001-7111-4660): complete, maintained publication list

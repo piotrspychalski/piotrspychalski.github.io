@@ -27,11 +27,9 @@ strong { font-weight:600; }
 .small { color:var(--muted); font-size:14px; } .meta { color:var(--muted); font-size:13.5px; margin:0 0 6px; overflow-wrap:anywhere; }
 .orig { color:var(--muted); font-size:14px; font-style:italic; margin:0 0 4px; }
 .box { background:var(--sheet); border:1px solid var(--hair); border-left:3px solid var(--ink); padding:16px 20px; margin:0 0 16px; } .box > :last-child { margin-bottom:0; }
-.todo { background:#fff4d6; padding:0 4px; }
 .ids a, nav.years a { margin-right:14px; white-space:nowrap; }
 nav.years { font-family:var(--mono); margin-bottom:8px; } nav.crumbs { font-size:14px; color:var(--muted); margin-bottom:16px; }
 figure { margin:20px 0; } figure img { display:block; width:100%; height:auto; border:1px solid var(--hair); background:#fff; } figcaption { font-size:14px; color:var(--muted); margin-top:8px; }
-.portret img { max-width:400px; } .dl a { display:inline-block; margin:4px 14px 4px 0; }
 
 /* Strona główna (PL i EN): zdjęcie z opisem, niżej sekcje z tytułem po lewej */
 .dom { max-width:1040px; }

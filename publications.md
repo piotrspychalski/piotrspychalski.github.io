@@ -2,9 +2,23 @@
 
 > Colorectal surgeon and clinical researcher, Medical University of Gdańsk and University Clinical Centre, Gdańsk, Poland. ORCID 0000-0001-7111-4660, Wikidata Q57611140. Plain-language summaries (English and Polish) of all papers.
 
-HTML: https://piotrspychalski.pl/publications/ (English), https://piotrspychalski.pl/pl/publikacje/ (Polski). Last updated 2026-09-27.
+HTML: https://piotrspychalski.pl/publications/ (English), https://piotrspychalski.pl/pl/publikacje/ (Polski). Last updated 2026-12-16.
 
 ## 2026
+
+### Long-term outcomes and interval cancers after endoscopic mucosal resection of large colorectal polyps.
+Spychalski P, Gołębiewska A, Połomska K, Kowalik J, Prud M, Reluga W, et al. *Gut* 2026. DOI: 10.1136/gutjnl-2025-337068. PMID: 42963117.
+
+Study of long-term outcomes and interval cancers after endoscopic mucosal resection (EMR) of large colorectal polyps, carried out by centres in Gdańsk and Warsaw. The PubMed record contains no abstract.
+
+PL: Praca ośrodków z Gdańska i Warszawy o wynikach odległych po endoskopowej resekcji śluzówkowej (EMR), czyli usunięciu dużych polipów jelita grubego podczas kolonoskopii, oraz o rakach interwałowych, czyli rozpoznanych między zaplanowanymi badaniami. W bazie PubMed praca nie ma streszczenia.
+
+### Neuromuscular blockade protocol for effective intraoperative neuromonitoring in thyroid surgery: a systematic review.
+Janicki L, Patel A, Spychalski P, Kobiela J, Stefaniak J, Hellmann A. *Frontiers in Medicine* 2026. DOI: 10.3389/fmed.2026.1994879. PMID: 43157097.
+
+Systematic review of EMBASE, Web of Science, MEDLINE, Cochrane Library and Scopus (276 articles retrieved) on neuromuscular blocking agents and intraoperative neuromonitoring (IONM) in thyroid surgery; 8 studies assessed the influence of blockade and 7 its reversal. Low-dose rocuronium (1x effective dose) gave better IONM conditions than 2x the effective dose and better intubation conditions than no blockade, and selective sugammadex reversal in case of poor signal was more reliable than routine reversal. The authors consider two approaches most viable: low-dose rocuronium, or a 2x effective dose with selective reversal with 1 mg/kg sugammadex; large randomised trials are needed.
+
+PL: Podczas operacji tarczycy można na bieżąco kontrolować czynność nerwów odpowiadających za głos (monitorowanie śródoperacyjne), ale leki zwiotczające mięśnie, podawane do znieczulenia, mogą zakłócać ten pomiar. Przegląd objął 8 badań nad wpływem tych leków i 7 badań nad odwracaniem ich działania. Za najbardziej praktyczne autorzy uznali dwa sposoby: małą dawkę rokuronium albo dawkę dwukrotnie większą, której działanie odwraca się lekiem (sugammadeksem), gdy sygnał z nerwu jest słaby. Potrzebne są jednak duże badania z randomizacją.
 
 ### Long-Term Functional Outcomes After Prehabilitation in Frail Older Adults Undergoing Colorectal Cancer Surgery: A One-Year Prospective Cohort Study.
 Dobrzycka M, Wołoszyn P, Prud M, Bieniaszewski K, Spychalski P, Gierat-Haponiuk K, et al. *Journal of Clinical Medicine* 2026. DOI: 10.3390/jcm15124731. PMID: 42355899.
