@@ -2,6 +2,17 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
+<script>
+// Przeglądarka w innym języku niż polski (albo wcześniejszy wybór EN) otwiera wersję angielską. Zostają: wybór PL, ?lang=pl,
+// przejścia w obrębie tej strony i roboty wyszukiwarek (Googlebot ma en-US, więc polska strona wypadłaby z wyników).
+(function () {
+  if (/[?&]lang=pl(&|$)/.test(location.search) || /bot|crawl|spider|slurp|facebookexternalhit|google-inspectiontool|lighthouse/i.test(navigator.userAgent)) return;
+  var saved = null, l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  try { if (new URL(document.referrer).host === location.host) return; } catch (e) {}
+  if (saved === 'en' || (saved !== 'pl' && l && !/^pl\b/i.test(l))) location.replace('/' + ({ '#leczenie': '#practice', '#publikacje': '#publications', '#granty': '#grants', '#media': '#media' }[location.hash] || ''));
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>dr n. med. Piotr Spychalski | chirurgia kolorektalna, UCK Gdańsk</title>
 <meta name="description" content="dr n. med. Piotr Spychalski, specjalista chirurgii ogólnej, oddział chirurgii kolorektalnej Uniwersyteckiego Centrum Klinicznego w Gdańsku. Rak jelita grubego (okrężnicy i odbytnicy), chirurgia robotyczna i laparoskopowa, choroba uchyłkowa, stomia, choroby proktologiczne. Leczenie w ramach NFZ.">
