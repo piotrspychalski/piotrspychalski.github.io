@@ -3,14 +3,12 @@
 <head>
 <meta charset="utf-8">
 <script>
-// Polish browsers (or an earlier click on "Polski") go to /pl/; ?lang=en or an earlier click on "English" stays here.
+// Browsers set to Polish (or an earlier click on "Polski") go to /pl/; ?lang=en or an earlier click on "English" stays here.
 (function () {
   if (/[?&]lang=en(&|$)/.test(location.search)) return;
   var saved = null;
   try { saved = localStorage.getItem('lang'); } catch (e) {}
-  var langs = navigator.languages || [navigator.language || ''];
-  var pl = false;
-  for (var i = 0; i < langs.length; i++) if (/^pl/i.test(langs[i])) pl = true;
+  var pl = /^pl\b/i.test((navigator.languages && navigator.languages[0]) || navigator.language || '');   // the first language only
   if (saved === 'pl' || (!saved && pl)) location.replace('/pl/' + ({ '#practice': '#leczenie', '#publications': '#publikacje', '#grants': '#granty', '#media': '#media' }[location.hash] || ''));
 })();
 </script>

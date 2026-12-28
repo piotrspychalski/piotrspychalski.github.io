@@ -2,6 +2,17 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
+<script>
+// Przeglądarka w innym języku niż polski (albo wcześniejszy wybór EN) otwiera wersję angielską. Zostają: wybór PL, ?lang=pl,
+// przejścia w obrębie tej strony i roboty wyszukiwarek (Googlebot ma en-US, więc polska strona wypadłaby z wyników).
+(function () {
+  if (/[?&]lang=pl(&|$)/.test(location.search) || /bot|crawl|spider|slurp|facebookexternalhit|google-inspectiontool|lighthouse/i.test(navigator.userAgent)) return;
+  var saved = null, l = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+  try { saved = localStorage.getItem('lang'); } catch (e) {}
+  try { if (new URL(document.referrer).host === location.host) return; } catch (e) {}
+  if (saved === 'en' || (saved !== 'pl' && l && !/^pl\b/i.test(l))) location.replace('/publications/' + location.hash);
+})();
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Publikacje dr. n. med. Piotra Spychalskiego: streszczenia w przystępnym języku</title>
 <meta name="description" content="Wszystkie prace naukowe dr. n. med. Piotra Spychalskiego (chirurgia jelita grubego, UCK i Gdański Uniwersytet Medyczny) ze streszczeniami po polsku: rak jelita grubego, kolonoskopia przesiewowa, radioterapia, stomia, prehabilitacja.">
